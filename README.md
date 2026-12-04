@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I'm Danny a developer based in France.
+
+I create everything I want and imagine.
+
+My main tech stack is PHP, Laravel, Flutter, C#, C++ and Java. My favorite tools are VSCode and Android Studio.
+
 <!--
 **DannyRenou/DannyRenou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
